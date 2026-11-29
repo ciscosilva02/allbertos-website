@@ -95,3 +95,6 @@
 @media(min-width:860px){.mi.mi-ph{--mi-th:150px}}
 @media(min-width:1040px){.mi.mi-ph{--mi-th:176px}}
 .mpart-dark .mi-img{box-shadow:0 14px 26px -12px rgba(0,0,0,.7)}
+
+/* hidden menu items (not on the Toast register) stay hidden even with grid styles */
+.mi[hidden]{display:none !important}
